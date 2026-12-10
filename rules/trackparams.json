@@ -1316,6 +1316,7 @@
               "referer_video_id",
               "referid",
               "referral",
+              "referral_content",
               "referred_by",
               "referrer",
               "referrer_action",
