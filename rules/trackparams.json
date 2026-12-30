@@ -1675,6 +1675,7 @@
               "trk_outlook_origin",
               "trk_thread_id",
               "trk_user",
+              "trkid",
               "trkInfo",
               "ts",
               "ts_id",
